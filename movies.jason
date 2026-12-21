@@ -1,0 +1,20 @@
+
+{
+  "movies": [
+    {
+      "name": "Spider-Man: No Way Home",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
+      "movie_link": "https://example.com/spiderman"
+    },
+    {
+      "name": "Avengers: Endgame",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/or06FN3Dka5tukK1e9sl16pB3iy.jpg",
+      "movie_link": "https://example.com/avengers"
+    },
+    {
+      "name": "Interstellar",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
+      "movie_link": "https://example.com/interstellar"
+    }
+  ]
+}
